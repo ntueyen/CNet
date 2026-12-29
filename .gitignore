@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+.wrangler/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Reference teaching materials (excluded by default to avoid committing large/copyrighted binaries)
+SLIDE.AVI
+SlideWindow.pdf
